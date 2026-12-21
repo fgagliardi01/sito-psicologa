@@ -60,19 +60,27 @@ export default function Home() {
           <h2 className="title">Il mio percorso</h2>
           <div className="card">
             <ul style={{ margin: 0, paddingLeft: 18 }}>
-              <li>
-                Laurea Triennale in Scienze e Tecniche di Psicologia Cognitiva –
-                Università Magna Grecia di Catanzaro
-              </li>
-              <li>
-                Laurea Magistrale in Psicologia Clinica (LM-51) – Università
-                LUMSA di Roma
-              </li>
-              <li>
-                Master di II livello in Psicodiagnostica Clinica dell’Età
-                Adolescenziale e Adulta – Università LUMSA
-              <li>Iscritta all’Albo degli Psicologi del Lazio n. 32609</li>
-              <li> Specializzazione in Psicoterapia Cognitivo - Comportamentale (in corso) - CRP Roma
+<ul>
+  <li>
+    Laurea Triennale in Scienze e Tecniche di Psicologia Cognitiva –
+    Università Magna Grecia di Catanzaro
+  </li>
+  <li>
+    Laurea Magistrale in Psicologia Clinica (LM-51) –
+    Università LUMSA di Roma
+  </li>
+  <li>
+    Master di II livello in Psicodiagnostica Clinica dell’Età
+    Adolescenziale e Adulta – Università LUMSA
+  </li>
+  <li>
+    Iscritta all’Albo degli Psicologi del Lazio n. 32609
+  </li>
+  <li>
+    Specializzazione in Psicoterapia Cognitivo-Comportamentale
+    (in corso) – CRP Roma
+  </li>
+</ul>
                   
             </ul>
           </div>
