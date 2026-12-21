@@ -60,7 +60,6 @@ export default function Home() {
           <h2 className="title">Il mio percorso</h2>
           <div className="card">
             <ul style={{ margin: 0, paddingLeft: 18 }}>
-<ul>
   <li>
     Laurea Triennale in Scienze e Tecniche di Psicologia Cognitiva –
     Università Magna Grecia di Catanzaro
@@ -80,8 +79,7 @@ export default function Home() {
     Specializzazione in Psicoterapia Cognitivo-Comportamentale
     (in corso) – CRP Roma
   </li>
-</ul>
-                  
+</ul>                  
             </ul>
           </div>
         </div>
