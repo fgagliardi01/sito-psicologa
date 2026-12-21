@@ -73,7 +73,7 @@ export default function Home() {
     Adolescenziale e Adulta – Università LUMSA
   </li>
   <li>
-    Iscritta all’Albo degli Psicologi del Lazio n. 32609
+    Iscrizione all’Albo degli Psicologi del Lazio n. 32609
   </li>
   <li>
     Specializzazione in Psicoterapia Cognitivo-Comportamentale
