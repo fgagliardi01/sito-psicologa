@@ -78,8 +78,7 @@ export default function Home() {
   <li>
     Specializzazione in Psicoterapia Cognitivo-Comportamentale
     (in corso) – CRP Roma
-  </li>
-</ul>                  
+  </li>                 
             </ul>
           </div>
         </div>
