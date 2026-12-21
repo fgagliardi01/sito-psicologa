@@ -70,9 +70,10 @@ export default function Home() {
               </li>
               <li>
                 Master di II livello in Psicodiagnostica Clinica dell’Età
-                Adolescenziale e Adulta (in corso) – Università LUMSA
-              </li>
+                Adolescenziale e Adulta – Università LUMSA
               <li>Iscritta all’Albo degli Psicologi del Lazio n. 32609</li>
+              <li> Specializzazione in Psicoterapia Cognitivo - Comportamentale (in corso) - CRP Roma
+                  
             </ul>
           </div>
         </div>
